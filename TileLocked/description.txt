@@ -1,0 +1,26 @@
+TileLocked
+
+Every tile must be earned.
+
+TileLocked transforms Terraria into a territory-expansion challenge where the world starts locked behind a grid system. Explore, defeat bosses, complete achievements, and spend your hard-earned coins to unlock more of the world.
+How It Works
+The world is divided into grid cells.
+Locked cells cannot be entered.
+Unlock new territory with coins or free tiles.
+Defeat bosses and complete milestones to expand faster.
+Conquer Terraria one tile at a time.
+Current Version 1.0.1 Alpha
+
+This is an early release of TileLocked. Additional achievements, world setup options, UI improvements, and more customization features are planned for future updates.
+
+Controls
+Toggle Grid Overlay
+Toggle Free Tile Spending
+Toggle Touch Buy
+Teleport to Nearest Unlocked Tile
+
+(See the in-game Guidebook for details.)
+
+Version 1.0.1 Alpha adds:
+
+New Bestiary Reward System that gives you one free tile for every 5 new entities you kill.

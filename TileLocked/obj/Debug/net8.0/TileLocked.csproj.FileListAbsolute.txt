@@ -1,0 +1,12 @@
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\bin\Debug\net8.0\TileLocked.deps.json
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\bin\Debug\net8.0\TileLocked.dll
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\bin\Debug\net8.0\TileLocked.pdb
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.csproj.AssemblyReference.cache
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.AssemblyInfoInputs.cache
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.AssemblyInfo.cs
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.csproj.CoreCompileInputs.cache
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.dll
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\refint\TileLocked.dll
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\TileLocked.pdb
+C:\Users\Marcu.MARCUS\OneDrive\Documents\My Games\Terraria\tModLoader\ModSources\TileLocked\obj\Debug\net8.0\ref\TileLocked.dll

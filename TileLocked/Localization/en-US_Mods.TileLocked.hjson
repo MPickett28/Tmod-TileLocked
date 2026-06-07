@@ -1,0 +1,145 @@
+Keybinds: {
+	"Toggle Grid Overlay.DisplayName": Toggle  Grid  Overlay
+	"Toggle Free Tile Spending.DisplayName": Toggle  Free  Tile  Spending
+	"Toggle Touch Buy.DisplayName": Toggle  Touch  Buy
+	"Safe Teleport.DisplayName": Safe  Teleport
+}
+
+Configs: {
+	TileLockedServerConfig: {
+		DisplayName: Tile Locked Server Config
+
+		CellSizeTiles: {
+			Label: Cell Size Tiles
+			Tooltip: ""
+		}
+
+		PriceIncreaseCopper: {
+			Label: Price Increase Copper
+			Tooltip: ""
+		}
+
+		SmallWorldPriceRatio: {
+			Label: Small World Price Ratio
+			Tooltip: ""
+		}
+
+		MediumWorldPriceRatio: {
+			Label: Medium World Price Ratio
+			Tooltip: ""
+		}
+
+		LargeWorldPriceRatio: {
+			Label: Large World Price Ratio
+			Tooltip: ""
+		}
+
+		StartingFreeTiles: {
+			Label: Starting Free Tiles
+			Tooltip: ""
+		}
+
+		LockedTileColor: {
+			Label: Locked Tile Color
+			Tooltip: ""
+		}
+
+		HoveredTileColor: {
+			Label: Hovered Tile Color
+			Tooltip: ""
+		}
+
+		GridLineColor: {
+			Label: Grid Line Color
+			Tooltip: ""
+		}
+
+		Headers: {
+			GridSettings: Grid Settings Header
+			PriceSettings: Price Settings Header
+			RewardSettings: Reward Settings Header
+			GridColors: Grid Colors Header
+		}
+
+		BossRewardTiles: {
+			Label: Boss Reward Tiles
+			Tooltip: ""
+		}
+
+		MiniBossRewardTiles: {
+			Label: Mini Boss Reward Tiles
+			Tooltip: ""
+		}
+
+		AchievementRewardTiles: {
+			Label: Achievement Reward Tiles
+			Tooltip: ""
+		}
+
+		BestiaryEntriesPerReward: {
+			Label: Bestiary Entries Per Reward
+			Tooltip: ""
+		}
+
+		BestiaryRewardTiles: {
+			Label: Bestiary Reward Tiles
+			Tooltip: ""
+		}
+	}
+
+	GridColorOptions: {
+		Tooltip: ""
+
+		Red: {
+			Label: Red
+			Tooltip: ""
+		}
+
+		Green: {
+			Label: Green
+			Tooltip: ""
+		}
+
+		Blue: {
+			Label: Blue
+			Tooltip: ""
+		}
+
+		Yellow: {
+			Label: Yellow
+			Tooltip: ""
+		}
+
+		Orange: {
+			Label: Orange
+			Tooltip: ""
+		}
+
+		Purple: {
+			Label: Purple
+			Tooltip: ""
+		}
+
+		Cyan: {
+			Label: Cyan
+			Tooltip: ""
+		}
+
+		Magenta: {
+			Label: Magenta
+			Tooltip: ""
+		}
+
+		White: {
+			Label: White
+			Tooltip: ""
+		}
+	}
+}
+
+Items: {
+	TileLockedGuidebook: {
+		DisplayName: Tile Locked Guidebook
+		Tooltip: ""
+	}
+}
